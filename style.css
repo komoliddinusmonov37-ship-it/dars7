@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+}
+
+/* HEADER */
+.header {
+  width: 90%;
+  margin: 30px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #458ff6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+.nav-links :hover{
+    background-color: #458FF6;
+    color: white;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+}
+
+/* HERO */
+.hero {
+  width: 90%;
+  margin: 70px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  width: 45%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.hero-text button {
+  padding: 14px 30px;
+  border: none;
+  background: #458ff6;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 50%;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* SERVICES */
+.services {
+  width: 90%;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: #f7f7f7;
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.active {
+  background: #458ff6;
+  color: white;
+}
+
+.active p {
+  color: white;
+}
+
+.learn-btn {
+  margin-top: 40px;
+  padding: 12px 30px;
+  border: 2px solid #458ff6;
+  background: transparent;
+  color: #458ff6;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* MORE INFO */
+.more-info {
+  width: 90%;
+  margin: 100px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.info-image {
+  width: 50%;
+}
+
+.info-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.info-text {
+  width: 40%;
+}
+
+.info-text h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.info-text p {
+  color: #777;
+  line-height: 1.8;
+}
+
+/* ARTICLES */
+.articles {
+  width: 90%;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.articles h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.article-cards {
+  display: flex;
+  gap: 25px;
+}
+
+.article {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.article img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.article h3 {
+  padding: 20px 20px 10px;
+}
+
+.article p {
+  padding: 0 20px 15px;
+  color: #777;
+}
+
+.article a {
+  display: inline-block;
+  padding: 0 20px 20px;
+  color: #458ff6;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 100px;
+  background: linear-gradient(to right, #5ba4ff, #458ff6);
+  color: white;
+  padding: 60px 10%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  width: 300px;
+}
+
+.footer-left h2 {
+  margin-bottom: 20px;
+}
+
+.footer-left p {
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 70px;
+}
+
+.footer-links h4 {
+  margin-bottom: 15px;
+}
+
+.footer-links p {
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+
+  .hero,
+  .more-info {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-image,
+  .info-image,
+  .info-text {
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .article-cards {
+    flex-direction: column;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+}
+.cards img{
+    width: 70.9054183959961px;
+height: 82.83370208740234px;
+top: 1019.99px;
+left: 181.98px;
+
+
+}
+.cards :hover{
+    background-color: #5A98F2;
+    color: white;
+}
+.learn-btn :hover{
+    background-color: #458FF6;
+    color: white;
+}
+.lobr :hover{
+    background-color: #458ff6;
+    color: white;
+}
+.todey :hover{
+    background-color: #458FF6;
+    color: white;
+}
